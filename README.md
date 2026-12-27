@@ -1,8 +1,8 @@
-# Norah Alanzi
+<img src="assets/header.svg" width="100%" alt="Norah Alanzi" />
 
 Computer science graduate building full-stack platforms, data pipelines, and applied ML models — from idea to something people actually use.
 
-## Projects
+## 🧩 Projects
 
 **iLeap — AI-Powered Adaptive Learning Platform** *(Graduation Project)*
 Two systems in one platform: iLeap Tutor, which generates standards-aligned university course content, and iLeap Learner, which adapts lesson paths to each learner's progress. Built with React, TypeScript, Node.js, and Python/FastAPI on PostgreSQL, with a Google Gemini + RAG pipeline behind the content generation.
@@ -26,10 +26,10 @@ A task manager built around a custom stack implementation, with a full design re
 **[Car Rental System](https://github.com/norahalanziii/Car-rental-system-)**
 A console app for managing a rental fleet — guest bookings, insurance and payment flows, auto-generated bills. C++.
 
-## Skills
+## 🛠️ Skills
 
 Python · Java · C++ · PHP · TypeScript · SQL · Power BI · Git · scikit-learn · PostgreSQL / MySQL
 
-## Contact
+## 📬 Contact
 
 [LinkedIn](https://www.linkedin.com/in/norah-alanzi-a21769225)
